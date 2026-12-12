@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T13:49:42.613708+00:00",
+  "updated_at_utc": "2026-12-12T13:59:58.344333+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -8,7 +8,7 @@
     "required_image_jobs": 1666,
     "queue_qa_approved_jobs": 51,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 136,
+    "pending_visual_qa_jobs": 135,
     "remaining_queue_jobs": 1490,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
@@ -36,11 +36,11 @@
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
     "pending": 1259,
-    "pending_visual_qa": 136,
+    "pending_visual_qa": 135,
     "qa_approved": 51,
     "rejected": 2,
     "blocked": 4,
-    "blocked_visual_qa": 36
+    "blocked_visual_qa": 37
   },
   "rates": {
     "queue_accepted_percent": 10.56,
@@ -666,8 +666,8 @@
       "queue_by_state": {
         "owner_approved": 1,
         "qa_approved": 4,
-        "blocked_visual_qa": 2,
-        "pending_visual_qa": 7
+        "blocked_visual_qa": 3,
+        "pending_visual_qa": 6
       },
       "verified_products_files": 7,
       "conflict": false
@@ -1953,6 +1953,12 @@
         "view": "left",
         "state": "blocked_visual_qa",
         "reason": "Visible label is too narrow for the complete official logo and readable benefit text without overflow or distortion."
+      },
+      {
+        "sku": "POVU-AFM-500ML",
+        "view": "label-front",
+        "state": "blocked_visual_qa",
+        "reason": "Detached blue title artifact remains after targeted correction; retained for review."
       },
       {
         "sku": "POVU-SMS-100ML",
