@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T15:51:45.633322+00:00",
+  "updated_at_utc": "2026-12-12T15:56:28.424144+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -8,7 +8,7 @@
     "required_image_jobs": 1666,
     "queue_qa_approved_jobs": 54,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 122,
+    "pending_visual_qa_jobs": 120,
     "remaining_queue_jobs": 1487,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
@@ -36,11 +36,11 @@
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
     "pending": 1259,
-    "pending_visual_qa": 122,
+    "pending_visual_qa": 120,
     "qa_approved": 54,
     "rejected": 2,
     "blocked": 4,
-    "blocked_visual_qa": 47
+    "blocked_visual_qa": 49
   },
   "rates": {
     "queue_accepted_percent": 10.74,
@@ -462,9 +462,8 @@
       "queue_total": 14,
       "queue_by_state": {
         "owner_approved": 2,
-        "blocked_visual_qa": 9,
-        "qa_approved": 1,
-        "pending_visual_qa": 2
+        "blocked_visual_qa": 11,
+        "qa_approved": 1
       },
       "verified_products_files": 6,
       "conflict": false
@@ -1856,6 +1855,18 @@
         "view": "carton",
         "state": "blocked_visual_qa",
         "reason": "Original digital carton visually inspected, logo and native event verified; editable ink masks missing; carton specs unverified."
+      },
+      {
+        "sku": "POVU-ALC-1L",
+        "view": "retail",
+        "state": "blocked_visual_qa",
+        "reason": "Original visually reviewed and logo reconstruction verified; event native hash matches; exact dispatch start and editable ink masks remain unverified."
+      },
+      {
+        "sku": "POVU-ALC-1L",
+        "view": "pos",
+        "state": "blocked_visual_qa",
+        "reason": "Original visually reviewed and logo reconstruction verified; event native hash matches; exact dispatch start and editable ink masks remain unverified."
       },
       {
         "sku": "POVU-BGS-1L",
