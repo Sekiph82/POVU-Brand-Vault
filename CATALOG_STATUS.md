@@ -1,6 +1,6 @@
 # Catalogue status
 
-Updated: 2026-12-12T18:48:38.186727+00:00
+Updated: 2026-12-12T19:20:50.983018+00:00
 
 Counts are based on local records and SHA-256 verification. UNKNOWN means evidence was not available.
 
@@ -9,10 +9,10 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - sku_records: 119
 - packaging_candidates: 119
 - required_image_jobs: 1666
-- queue_qa_approved_jobs: 59
+- queue_qa_approved_jobs: 60
 - queue_owner_approved_jobs: 125
-- pending_visual_qa_jobs: 115
-- remaining_queue_jobs: 1482
+- pending_visual_qa_jobs: 114
+- remaining_queue_jobs: 1481
 - produced_unique_images: UNKNOWN
 - user_approved_unique_images: UNKNOWN
 - rejected_unique_images: UNKNOWN
@@ -25,14 +25,14 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - vault_completed_product_cards: UNKNOWN
 - vault_completed_packaging_cards: UNKNOWN
 - images_transferred_to_applications: UNKNOWN
-- products_manifest_entries: 400
-- products_entries_hash_verified: 400
+- products_manifest_entries: 401
+- products_entries_hash_verified: 401
 - products_entries_missing: 0
 - products_entries_hash_mismatch: 0
 - duplicate_hash_groups: 0
 - inventory_conflicts: 12
 - industrial_without_sku: 7
-- products_image_files: 400
+- products_image_files: 401
 - products_unregistered_files: 0
 
 ## Queue states
@@ -42,13 +42,13 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - blocked_visual_qa: 49
 - owner_approved: 125
 - pending: 1259
-- pending_visual_qa: 115
-- qa_approved: 59
+- pending_visual_qa: 114
+- qa_approved: 60
 - rejected: 2
 
 ## Rates
 
-- Queue accepted jobs: 184/1666 (11.04%); owner approval rate: UNKNOWN.
+- Queue accepted jobs: 185/1666 (11.1%); owner approval rate: UNKNOWN.
 
 ## Sources and limits
 
@@ -101,7 +101,7 @@ Per-SKU details, blocked jobs, duplicate paths, and discrepancies are in CATALOG
 | POVU-LMB-15ML | sachet | 15ml | 14 | 2 | 4 |
 | POVU-ORS-1L | bottle | 1L | 14 | 2 | 4 |
 | POVU-GFD-1L | bottle | 1L | 14 | 2 | 4 |
-| POVU-ALC-30ML | sachet | 30ml | 14 | 8 | 11 |
+| POVU-ALC-30ML | sachet | 30ml | 14 | 9 | 12 |
 | POVU-ALC-1L | bottle | 1L | 14 | 3 | 6 |
 | POVU-BGS-1L | bottle | 1L | 14 | 3 | 5 |
 | POVU-GRA-1L | bottle | 1L | 14 | 2 | 4 |
