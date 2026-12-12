@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T09:49:09.070643+00:00",
+  "updated_at_utc": "2026-12-12T09:51:47.969632+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -8,7 +8,7 @@
     "required_image_jobs": 1666,
     "queue_qa_approved_jobs": 48,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 140,
+    "pending_visual_qa_jobs": 139,
     "remaining_queue_jobs": 1493,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
@@ -36,10 +36,10 @@
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
     "pending": 1259,
-    "pending_visual_qa": 140,
+    "pending_visual_qa": 139,
     "qa_approved": 48,
     "rejected": 2,
-    "blocked": 3,
+    "blocked": 4,
     "blocked_visual_qa": 36
   },
   "rates": {
@@ -653,7 +653,7 @@
         "owner_approved": 1,
         "qa_approved": 5,
         "blocked_visual_qa": 7,
-        "pending_visual_qa": 1
+        "blocked": 1
       },
       "verified_products_files": 8,
       "conflict": false
@@ -1923,6 +1923,12 @@
         "view": "family",
         "state": "blocked_visual_qa",
         "reason": "Family benefit captions too small after targeted type correction; candidate retained."
+      },
+      {
+        "sku": "POVU-AFM-30ML",
+        "view": "retail",
+        "state": "blocked",
+        "reason": "Shelf thumbnails permitted by QA protocol, but current text-verification receipt cannot truthfully record unreadable miniature text; full-size source is readable. Safe validation method needed."
       },
       {
         "sku": "POVU-AFM-30ML",
