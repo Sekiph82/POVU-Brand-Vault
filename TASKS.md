@@ -38,3 +38,12 @@ No changes to nine approved character identities. No output from ImageGen may ov
 - [ ] BV-043: Reconcile 12 catalogue conflicts, seven industrial entries without SKU, and remaining SKU/packaging discrepancies without inventing identifiers.
 - [ ] BV-044: Compare POVU ERP, POVU CONNECT, and Vault product/packaging/image identities; report unverified application transfers separately.
 - [ ] BV-045: Continue the existing SKU-by-SKU 14-view ImageGen queue; retain owner approvals and record QA, pending owner review, failures and blocked tasks separately.
+
+## BV-05 — Full active production goal and completion gate
+
+- [ ] BV-050: Execute the complete owner directive and completion criteria recorded in [PRODUCTION_GOAL.md](PRODUCTION_GOAL.md); this supplements BV-040–045 and the active SKU-by-SKU 14-image goal.
+- [ ] BV-051: Verify report refresh after production, QA, approvals, rejections and synchronization, daily history, main-branch publication and remote accessibility; do not claim automatic GitHub publication without evidence.
+- [ ] BV-052: Determine evidence-backed unique production, owner-approval, rejection and synchronization counts, reconcile Products, and report UNKNOWN where evidence is incomplete.
+- [ ] BV-053: Reconcile the 12 catalogue conflicts, seven SKU-less industrial items and other discrepancies from verified sources; separate owner decisions and continue independent work.
+- [ ] BV-054: Verify actual ERP/CONNECT/Vault product, package, image and transfer identities and record external dependencies with precise paths and evidence.
+- [ ] BV-055: Complete all applicable images and cards, QA, required owner approvals, reconciliation and verified synchronization before marking the overarching goal complete; preserve approvals and checkpoint unresolved dependencies.

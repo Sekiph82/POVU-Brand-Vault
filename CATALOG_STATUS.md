@@ -1,6 +1,6 @@
 # Catalogue status
 
-Updated: 2026-12-12T10:20:34.057504+00:00
+Updated: 2026-12-12T10:23:43.190449+00:00
 
 Counts are based on local records and SHA-256 verification. UNKNOWN means evidence was not available.
 
