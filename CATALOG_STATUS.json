@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T16:15:41.546021+00:00",
+  "updated_at_utc": "2026-12-12T16:28:00.248079+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
     "packaging_candidates": 119,
     "required_image_jobs": 1666,
-    "queue_qa_approved_jobs": 55,
+    "queue_qa_approved_jobs": 56,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 119,
-    "remaining_queue_jobs": 1486,
+    "pending_visual_qa_jobs": 118,
+    "remaining_queue_jobs": 1485,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
     "rejected_unique_images": "UNKNOWN",
@@ -22,29 +22,29 @@
     "vault_completed_product_cards": "UNKNOWN",
     "vault_completed_packaging_cards": "UNKNOWN",
     "images_transferred_to_applications": "UNKNOWN",
-    "products_manifest_entries": 396,
-    "products_entries_hash_verified": 396,
+    "products_manifest_entries": 397,
+    "products_entries_hash_verified": 397,
     "products_entries_missing": 0,
     "products_entries_hash_mismatch": 0,
     "duplicate_hash_groups": 0,
     "inventory_conflicts": 12,
     "industrial_without_sku": 7,
-    "products_image_files": 396,
+    "products_image_files": 397,
     "products_unregistered_files": 0
   },
   "queue_states": {
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
     "pending": 1259,
-    "pending_visual_qa": 119,
-    "qa_approved": 55,
+    "pending_visual_qa": 118,
+    "qa_approved": 56,
     "rejected": 2,
     "blocked": 4,
     "blocked_visual_qa": 49
   },
   "rates": {
-    "queue_accepted_percent": 10.8,
-    "numerator_accepted_jobs": 180,
+    "queue_accepted_percent": 10.86,
+    "numerator_accepted_jobs": 181,
     "denominator_required_jobs": 1666,
     "owner_approval_rate": "UNKNOWN"
   },
@@ -448,11 +448,11 @@
       "queue_total": 14,
       "queue_by_state": {
         "owner_approved": 2,
-        "qa_approved": 2,
-        "pending_visual_qa": 8,
+        "qa_approved": 3,
+        "pending_visual_qa": 7,
         "blocked_visual_qa": 2
       },
-      "verified_products_files": 7,
+      "verified_products_files": 8,
       "conflict": false
     },
     {
