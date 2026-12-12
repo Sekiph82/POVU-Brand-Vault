@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T15:20:33.579400+00:00",
+  "updated_at_utc": "2026-12-12T15:28:01.425486+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -8,7 +8,7 @@
     "required_image_jobs": 1666,
     "queue_qa_approved_jobs": 54,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 128,
+    "pending_visual_qa_jobs": 127,
     "remaining_queue_jobs": 1487,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
@@ -36,11 +36,11 @@
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
     "pending": 1259,
-    "pending_visual_qa": 128,
+    "pending_visual_qa": 127,
     "qa_approved": 54,
     "rejected": 2,
     "blocked": 4,
-    "blocked_visual_qa": 41
+    "blocked_visual_qa": 42
   },
   "rates": {
     "queue_accepted_percent": 10.74,
@@ -462,8 +462,8 @@
       "queue_total": 14,
       "queue_by_state": {
         "owner_approved": 2,
-        "blocked_visual_qa": 3,
-        "pending_visual_qa": 8,
+        "blocked_visual_qa": 4,
+        "pending_visual_qa": 7,
         "qa_approved": 1
       },
       "verified_products_files": 6,
@@ -1808,6 +1808,12 @@
         "view": "catalogue",
         "state": "blocked_visual_qa",
         "reason": "Targeted correction resolves caption overlap but source title extraction leaves fragmented underline and rough edges."
+      },
+      {
+        "sku": "POVU-ALC-1L",
+        "view": "mascot",
+        "state": "blocked_visual_qa",
+        "reason": "Targeted correction fixes Bubbles belly; final AllClean title has visibly broken cyan edges and underline."
       },
       {
         "sku": "POVU-ALC-1L",
