@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T19:20:50.983018+00:00",
+  "updated_at_utc": "2026-12-12T20:28:07.458418+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
     "packaging_candidates": 119,
     "required_image_jobs": 1666,
-    "queue_qa_approved_jobs": 60,
+    "queue_qa_approved_jobs": 58,
     "queue_owner_approved_jobs": 125,
     "pending_visual_qa_jobs": 114,
-    "remaining_queue_jobs": 1481,
+    "remaining_queue_jobs": 1483,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
     "rejected_unique_images": "UNKNOWN",
@@ -22,14 +22,14 @@
     "vault_completed_product_cards": "UNKNOWN",
     "vault_completed_packaging_cards": "UNKNOWN",
     "images_transferred_to_applications": "UNKNOWN",
-    "products_manifest_entries": 401,
-    "products_entries_hash_verified": 401,
+    "products_manifest_entries": 399,
+    "products_entries_hash_verified": 399,
     "products_entries_missing": 0,
     "products_entries_hash_mismatch": 0,
     "duplicate_hash_groups": 0,
     "inventory_conflicts": 12,
     "industrial_without_sku": 7,
-    "products_image_files": 401,
+    "products_image_files": 399,
     "products_unregistered_files": 0
   },
   "queue_states": {
@@ -37,14 +37,14 @@
     "awaiting_identity_evidence": 53,
     "pending": 1259,
     "pending_visual_qa": 114,
-    "qa_approved": 60,
+    "qa_approved": 58,
     "rejected": 2,
     "blocked": 4,
-    "blocked_visual_qa": 49
+    "blocked_visual_qa": 51
   },
   "rates": {
-    "queue_accepted_percent": 11.1,
-    "numerator_accepted_jobs": 185,
+    "queue_accepted_percent": 10.98,
+    "numerator_accepted_jobs": 183,
     "denominator_required_jobs": 1666,
     "owner_approval_rate": "UNKNOWN"
   },
@@ -448,11 +448,11 @@
       "queue_total": 14,
       "queue_by_state": {
         "owner_approved": 2,
-        "qa_approved": 7,
-        "blocked_visual_qa": 2,
+        "qa_approved": 6,
+        "blocked_visual_qa": 3,
         "pending_visual_qa": 3
       },
-      "verified_products_files": 12,
+      "verified_products_files": 11,
       "conflict": false
     },
     {
@@ -526,11 +526,11 @@
       "quantity": "500ml",
       "queue_total": 14,
       "queue_by_state": {
-        "qa_approved": 10,
+        "qa_approved": 9,
         "pending_visual_qa": 3,
-        "blocked_visual_qa": 1
+        "blocked_visual_qa": 2
       },
-      "verified_products_files": 15,
+      "verified_products_files": 14,
       "conflict": false
     },
     {
@@ -1803,6 +1803,12 @@
         "reason": "Targeted correction invented wide side panel; actual narrow edge cannot carry readable official logo. No actual side reference."
       },
       {
+        "sku": "POVU-ALC-30ML",
+        "view": "family",
+        "state": "blocked_visual_qa",
+        "reason": "Owner rejected implausible 30 ml sachet to 1 L bottle scale; source measurements unverified."
+      },
+      {
         "sku": "POVU-ALC-1L",
         "view": "catalogue",
         "state": "blocked_visual_qa",
@@ -1924,6 +1930,12 @@
       },
       {
         "sku": "POVU-CRV-500ML",
+        "view": "family",
+        "state": "blocked_visual_qa",
+        "reason": "Visual re-audit: 20 ml sachet appears implausibly large relative to 500 ml bottle; actual dimensions unverified."
+      },
+      {
+        "sku": "POVU-CRV-500ML",
         "view": "pos",
         "state": "blocked_visual_qa",
         "reason": "Targeted size correction overlaps shelf and header; fine labels remain small."
@@ -1974,7 +1986,7 @@
         "sku": "POVU-AFM-30ML",
         "view": "family",
         "state": "blocked_visual_qa",
-        "reason": "Family benefit captions too small after targeted type correction; candidate retained."
+        "reason": "Owner rejected 30 ml/500 ml scale; catalogue p35 shows sachet approximately 39% of bottle height. Corrected scene awaits final logo/label and QA."
       },
       {
         "sku": "POVU-AFM-30ML",
@@ -2010,7 +2022,7 @@
         "sku": "POVU-AFM-500ML",
         "view": "family",
         "state": "blocked_visual_qa",
-        "reason": "Two-logo reconstruction verified but editable glyph masks and exact generation timings are unavailable; strict evidence incomplete."
+        "reason": "Owner rejected 30 ml/500 ml scale; catalogue p35 shows sachet approximately 39% of bottle height. Corrected scene awaits final logo/label and QA."
       },
       {
         "sku": "POVU-AFM-500ML",
