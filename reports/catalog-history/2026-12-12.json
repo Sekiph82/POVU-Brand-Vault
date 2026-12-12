@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T22:09:27.091264+00:00",
+  "updated_at_utc": "2026-12-12T22:17:38.675058+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
     "packaging_candidates": 119,
     "required_image_jobs": 1666,
-    "queue_qa_approved_jobs": 60,
+    "queue_qa_approved_jobs": 61,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 116,
-    "remaining_queue_jobs": 1481,
+    "pending_visual_qa_jobs": 115,
+    "remaining_queue_jobs": 1480,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
     "rejected_unique_images": "UNKNOWN",
@@ -22,29 +22,29 @@
     "vault_completed_product_cards": "UNKNOWN",
     "vault_completed_packaging_cards": "UNKNOWN",
     "images_transferred_to_applications": "UNKNOWN",
-    "products_manifest_entries": 401,
-    "products_entries_hash_verified": 401,
+    "products_manifest_entries": 402,
+    "products_entries_hash_verified": 402,
     "products_entries_missing": 0,
     "products_entries_hash_mismatch": 0,
     "duplicate_hash_groups": 0,
     "inventory_conflicts": 12,
     "industrial_without_sku": 7,
-    "products_image_files": 401,
+    "products_image_files": 402,
     "products_unregistered_files": 0
   },
   "queue_states": {
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
-    "qa_approved": 60,
-    "pending_visual_qa": 116,
+    "qa_approved": 61,
     "pending": 1255,
+    "pending_visual_qa": 115,
     "rejected": 2,
     "blocked": 4,
     "blocked_visual_qa": 51
   },
   "rates": {
-    "queue_accepted_percent": 11.1,
-    "numerator_accepted_jobs": 185,
+    "queue_accepted_percent": 11.16,
+    "numerator_accepted_jobs": 186,
     "denominator_required_jobs": 1666,
     "owner_approval_rate": "UNKNOWN"
   },
@@ -68,11 +68,11 @@
       "queue_total": 14,
       "queue_by_state": {
         "owner_approved": 2,
-        "qa_approved": 2,
-        "pending_visual_qa": 2,
-        "pending": 8
+        "qa_approved": 3,
+        "pending": 8,
+        "pending_visual_qa": 1
       },
-      "verified_products_files": 6,
+      "verified_products_files": 7,
       "conflict": true
     },
     {
@@ -2176,11 +2176,6 @@
   "next_priority_jobs": [
     {
       "sku": "POVU-HWP-1KG",
-      "view": "mascot",
-      "state": "pending_visual_qa"
-    },
-    {
-      "sku": "POVU-HWP-1KG",
       "view": "back",
       "state": "pending"
     },
@@ -2222,6 +2217,11 @@
     {
       "sku": "POVU-HWP-1KG",
       "view": "pos",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-10KG",
+      "view": "catalogue",
       "state": "pending"
     }
   ],
