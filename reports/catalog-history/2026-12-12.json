@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T08:33:07.705543+00:00",
+  "updated_at_utc": "2026-12-12T08:51:37.923053+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -8,7 +8,7 @@
     "required_image_jobs": 1666,
     "queue_qa_approved_jobs": 46,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 144,
+    "pending_visual_qa_jobs": 143,
     "remaining_queue_jobs": 1495,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
@@ -36,11 +36,11 @@
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
     "pending": 1259,
-    "pending_visual_qa": 144,
+    "pending_visual_qa": 143,
     "qa_approved": 46,
     "rejected": 2,
     "blocked": 3,
-    "blocked_visual_qa": 34
+    "blocked_visual_qa": 35
   },
   "rates": {
     "queue_accepted_percent": 10.26,
@@ -652,8 +652,8 @@
       "queue_by_state": {
         "owner_approved": 1,
         "qa_approved": 3,
-        "blocked_visual_qa": 5,
-        "pending_visual_qa": 5
+        "blocked_visual_qa": 6,
+        "pending_visual_qa": 4
       },
       "verified_products_files": 6,
       "conflict": false
@@ -1911,6 +1911,12 @@
         "view": "left",
         "state": "blocked_visual_qa",
         "reason": "Single side profile corrected, but front label is too narrow to place the complete official logo visibly inside its boundaries; one targeted correction exhausted."
+      },
+      {
+        "sku": "POVU-AFM-30ML",
+        "view": "right45",
+        "state": "blocked_visual_qa",
+        "reason": "Text safety correction still leaves SURFACES touching adjacent icon; targeted correction exhausted."
       },
       {
         "sku": "POVU-AFM-30ML",
