@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T13:59:58.344333+00:00",
+  "updated_at_utc": "2026-12-12T14:17:02.792898+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -22,14 +22,14 @@
     "vault_completed_product_cards": "UNKNOWN",
     "vault_completed_packaging_cards": "UNKNOWN",
     "images_transferred_to_applications": "UNKNOWN",
-    "products_manifest_entries": 389,
-    "products_entries_hash_verified": 389,
+    "products_manifest_entries": 392,
+    "products_entries_hash_verified": 392,
     "products_entries_missing": 0,
     "products_entries_hash_mismatch": 0,
     "duplicate_hash_groups": 0,
     "inventory_conflicts": 12,
     "industrial_without_sku": 7,
-    "products_image_files": 389,
+    "products_image_files": 392,
     "products_unregistered_files": 0
   },
   "queue_states": {
@@ -669,7 +669,7 @@
         "blocked_visual_qa": 3,
         "pending_visual_qa": 6
       },
-      "verified_products_files": 7,
+      "verified_products_files": 10,
       "conflict": false
     },
     {

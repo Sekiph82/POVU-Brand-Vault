@@ -1,6 +1,6 @@
 # Catalogue status
 
-Updated: 2026-12-12T13:59:58.344333+00:00
+Updated: 2026-12-12T14:17:02.792898+00:00
 
 Counts are based on local records and SHA-256 verification. UNKNOWN means evidence was not available.
 
@@ -25,14 +25,14 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - vault_completed_product_cards: UNKNOWN
 - vault_completed_packaging_cards: UNKNOWN
 - images_transferred_to_applications: UNKNOWN
-- products_manifest_entries: 389
-- products_entries_hash_verified: 389
+- products_manifest_entries: 392
+- products_entries_hash_verified: 392
 - products_entries_missing: 0
 - products_entries_hash_mismatch: 0
 - duplicate_hash_groups: 0
 - inventory_conflicts: 12
 - industrial_without_sku: 7
-- products_image_files: 389
+- products_image_files: 392
 - products_unregistered_files: 0
 
 ## Queue states
@@ -118,7 +118,7 @@ Per-SKU details, blocked jobs, duplicate paths, and discrepancies are in CATALOG
 | POVU-BSP-500ML | angled | 500ml | 14 | 0 | 0 |
 | POVU-AQF-300ML | trigger | 300ml | 14 | 0 | 0 |
 | POVU-AFM-30ML | sachet | 30ml | 14 | 6 | 8 |
-| POVU-AFM-500ML | bottle | 500ml | 14 | 5 | 7 |
+| POVU-AFM-500ML | bottle | 500ml | 14 | 5 | 10 |
 | POVU-CBC-500ML | trigger | 500ml | 14 | 4 | 4 |
 | POVU-PLC-500ML | pump | 500ml | 14 | 1 | 2 |
 | POVU-PLC-5ML | sachet | 5ml | 14 | 1 | 3 |
