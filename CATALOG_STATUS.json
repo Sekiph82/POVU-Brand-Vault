@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T07:20:45.429215+00:00",
+  "updated_at_utc": "2026-12-12T07:28:58.725975+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -8,7 +8,7 @@
     "required_image_jobs": 1666,
     "queue_qa_approved_jobs": 40,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 149,
+    "pending_visual_qa_jobs": 151,
     "remaining_queue_jobs": 1501,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
@@ -35,8 +35,8 @@
   "queue_states": {
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
-    "pending": 1262,
-    "pending_visual_qa": 149,
+    "pending": 1260,
+    "pending_visual_qa": 151,
     "qa_approved": 40,
     "rejected": 2,
     "blocked": 3,
@@ -528,8 +528,8 @@
       "queue_total": 14,
       "queue_by_state": {
         "qa_approved": 6,
-        "pending": 3,
-        "pending_visual_qa": 4,
+        "pending_visual_qa": 6,
+        "pending": 1,
         "blocked_visual_qa": 1
       },
       "verified_products_files": 11,
