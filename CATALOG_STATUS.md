@@ -1,6 +1,6 @@
 # Catalogue status
 
-Updated: 2026-12-12T07:28:58.725975+00:00
+Updated: 2026-12-12T07:38:06.889680+00:00
 
 Counts are based on local records and SHA-256 verification. UNKNOWN means evidence was not available.
 
@@ -9,10 +9,10 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - sku_records: 119
 - packaging_candidates: 119
 - required_image_jobs: 1666
-- queue_qa_approved_jobs: 40
+- queue_qa_approved_jobs: 41
 - queue_owner_approved_jobs: 125
-- pending_visual_qa_jobs: 151
-- remaining_queue_jobs: 1501
+- pending_visual_qa_jobs: 150
+- remaining_queue_jobs: 1500
 - produced_unique_images: UNKNOWN
 - user_approved_unique_images: UNKNOWN
 - rejected_unique_images: UNKNOWN
@@ -25,14 +25,14 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - vault_completed_product_cards: UNKNOWN
 - vault_completed_packaging_cards: UNKNOWN
 - images_transferred_to_applications: UNKNOWN
-- products_manifest_entries: 378
-- products_entries_hash_verified: 378
+- products_manifest_entries: 379
+- products_entries_hash_verified: 379
 - products_entries_missing: 0
 - products_entries_hash_mismatch: 0
 - duplicate_hash_groups: 0
 - inventory_conflicts: 12
 - industrial_without_sku: 7
-- products_image_files: 378
+- products_image_files: 379
 - products_unregistered_files: 0
 
 ## Queue states
@@ -42,13 +42,13 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - blocked_visual_qa: 32
 - owner_approved: 125
 - pending: 1260
-- pending_visual_qa: 151
-- qa_approved: 40
+- pending_visual_qa: 150
+- qa_approved: 41
 - rejected: 2
 
 ## Rates
 
-- Queue accepted jobs: 165/1666 (9.9%); owner approval rate: UNKNOWN.
+- Queue accepted jobs: 166/1666 (9.96%); owner approval rate: UNKNOWN.
 
 ## Sources and limits
 
@@ -107,7 +107,7 @@ Per-SKU details, blocked jobs, duplicate paths, and discrepancies are in CATALOG
 | POVU-GRA-1L | bottle | 1L | 14 | 2 | 4 |
 | POVU-SCG-1L | bottle | 1L | 14 | 2 | 4 |
 | POVU-CRV-20ML | sachet | 20ml | 14 | 5 | 9 |
-| POVU-CRV-500ML | trigger | 500ml | 14 | 6 | 11 |
+| POVU-CRV-500ML | trigger | 500ml | 14 | 7 | 12 |
 | POVU-FLF-1L | bottle | 1L | 14 | 2 | 6 |
 | POVU-FLF-30ML | sachet | 30ml | 14 | 2 | 4 |
 | POVU-BWG-750ML | angled | 750ml | 14 | 1 | 2 |
