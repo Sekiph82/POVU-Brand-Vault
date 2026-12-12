@@ -1,6 +1,6 @@
 # Catalogue status
 
-Updated: 2026-12-12T08:03:13.125205+00:00
+Updated: 2026-12-12T08:10:48.588812+00:00
 
 Counts are based on local records and SHA-256 verification. UNKNOWN means evidence was not available.
 
@@ -11,7 +11,7 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - required_image_jobs: 1666
 - queue_qa_approved_jobs: 44
 - queue_owner_approved_jobs: 125
-- pending_visual_qa_jobs: 147
+- pending_visual_qa_jobs: 146
 - remaining_queue_jobs: 1497
 - produced_unique_images: UNKNOWN
 - user_approved_unique_images: UNKNOWN
@@ -39,10 +39,10 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 
 - awaiting_identity_evidence: 53
 - blocked: 3
-- blocked_visual_qa: 33
+- blocked_visual_qa: 34
 - owner_approved: 125
 - pending: 1259
-- pending_visual_qa: 147
+- pending_visual_qa: 146
 - qa_approved: 44
 - rejected: 2
 
