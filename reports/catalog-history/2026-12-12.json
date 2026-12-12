@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T07:14:34.318374+00:00",
+  "updated_at_utc": "2026-12-12T07:20:45.429215+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -8,7 +8,7 @@
     "required_image_jobs": 1666,
     "queue_qa_approved_jobs": 40,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 148,
+    "pending_visual_qa_jobs": 149,
     "remaining_queue_jobs": 1501,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
@@ -35,8 +35,8 @@
   "queue_states": {
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
-    "pending": 1263,
-    "pending_visual_qa": 148,
+    "pending": 1262,
+    "pending_visual_qa": 149,
     "qa_approved": 40,
     "rejected": 2,
     "blocked": 3,
@@ -528,8 +528,8 @@
       "queue_total": 14,
       "queue_by_state": {
         "qa_approved": 6,
-        "pending": 4,
-        "pending_visual_qa": 3,
+        "pending": 3,
+        "pending_visual_qa": 4,
         "blocked_visual_qa": 1
       },
       "verified_products_files": 11,
@@ -2117,6 +2117,13 @@
   "limitations": [
     "Owner-approved queue jobs are recorded states, not a count of unique user-approved files.",
     "Product file counts represent manifest entries; duplicate hashes are reported separately.",
-    "External application card and transfer counts require independent integration evidence."
-  ]
+    "External application card and transfer counts require independent integration evidence.",
+    "ERP comparison is static seed data; it does not establish live database or CONNECT synchronization."
+  ],
+  "integration_static_evidence": {
+    "erp_seed_sku_rows": 91,
+    "vault_sku_records": 119,
+    "shared_sku_codes": 91,
+    "actual_transfers": "UNKNOWN"
+  }
 }

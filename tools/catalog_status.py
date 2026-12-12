@@ -27,9 +27,15 @@ out={'schema_version':1,'updated_at_utc':now.isoformat(),'scope':'Local queue re
 out['counts']['products_image_files']=len(actual_images)
 out['counts']['products_unregistered_files']=len(unregistered)
 out['issues']['unregistered_products_paths']=unregistered
+integration=stage/'qa/reports/catalog-integration-static-20261212.json'
+if integration.is_file():
+ evidence=load(integration)
+ out['integration_static_evidence']={k:evidence[k] for k in ('erp_seed_sku_rows','vault_sku_records','shared_sku_codes','actual_transfers')}
+ out['limitations'].append('ERP comparison is static seed data; it does not establish live database or CONNECT synchronization.')
 write_json(root/'CATALOG_STATUS.json',out)
 lines=['# Catalogue status','',f"Updated: {out['updated_at_utc']}",'','Counts are based on local records and SHA-256 verification. UNKNOWN means evidence was not available.','','## Counts','']+[f'- {k}: {v}' for k,v in out['counts'].items()]+['','## Queue states','']+[f'- {k}: {v}' for k,v in sorted(states.items())]+['','## Rates','',f"- Queue accepted jobs: {owner+qa}/{total} ({out['rates']['queue_accepted_percent']}%); owner approval rate: UNKNOWN.",'','## Sources and limits','']+[f'- {x}' for x in out['sources']+out['limitations']]+['','Per-SKU details, blocked jobs, duplicate paths, and discrepancies are in CATALOG_STATUS.json.']
 lines += ['','## SKU and packaging status','','| SKU | Packaging | Quantity | Jobs | Accepted jobs | Products files |','| --- | --- | --- | ---: | ---: | ---: |']
 lines += [f"| {x['sku']} | {x['packaging']} | {x['quantity']} | {x['queue_total']} | {x['queue_by_state'].get('owner_approved',0)+x['queue_by_state'].get('qa_approved',0)} | {x['verified_products_files']} |" for x in per]
+if 'integration_static_evidence' in out:lines += ['','## Static integration evidence','',f"- ERP seed SKU rows: {out['integration_static_evidence']['erp_seed_sku_rows']}; matching Vault SKU codes: {out['integration_static_evidence']['shared_sku_codes']}. Live synchronization: UNKNOWN."]
 (root/'CATALOG_STATUS.md').write_text('\n'.join(lines)+'\n',encoding='utf8');write_json(root/'reports/catalog-history'/f"{now.date().isoformat()}.json",out)
 print(json.dumps(out['counts'],ensure_ascii=False))

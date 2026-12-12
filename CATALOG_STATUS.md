@@ -1,6 +1,6 @@
 # Catalogue status
 
-Updated: 2026-12-12T07:14:34.318374+00:00
+Updated: 2026-12-12T07:20:45.429215+00:00
 
 Counts are based on local records and SHA-256 verification. UNKNOWN means evidence was not available.
 
@@ -11,7 +11,7 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - required_image_jobs: 1666
 - queue_qa_approved_jobs: 40
 - queue_owner_approved_jobs: 125
-- pending_visual_qa_jobs: 148
+- pending_visual_qa_jobs: 149
 - remaining_queue_jobs: 1501
 - produced_unique_images: UNKNOWN
 - user_approved_unique_images: UNKNOWN
@@ -41,8 +41,8 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - blocked: 3
 - blocked_visual_qa: 32
 - owner_approved: 125
-- pending: 1263
-- pending_visual_qa: 148
+- pending: 1262
+- pending_visual_qa: 149
 - qa_approved: 40
 - rejected: 2
 
@@ -61,6 +61,7 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - Owner-approved queue jobs are recorded states, not a count of unique user-approved files.
 - Product file counts represent manifest entries; duplicate hashes are reported separately.
 - External application card and transfer counts require independent integration evidence.
+- ERP comparison is static seed data; it does not establish live database or CONNECT synchronization.
 
 Per-SKU details, blocked jobs, duplicate paths, and discrepancies are in CATALOG_STATUS.json.
 
@@ -187,3 +188,7 @@ Per-SKU details, blocked jobs, duplicate paths, and discrepancies are in CATALOG
 | STG-GLOWCLEAN-SHAMPOO-20G-SACHET | sachet | 20g | 14 | 2 | 4 |
 | STG-AUTOFOAM-50ML-SACHET | sachet | 50ml | 14 | 1 | 3 |
 | STG-MEDIWIPEEX-100PCS-WIPES | wipes | 100pcs | 14 | 2 | 4 |
+
+## Static integration evidence
+
+- ERP seed SKU rows: 91; matching Vault SKU codes: 91. Live synchronization: UNKNOWN.
