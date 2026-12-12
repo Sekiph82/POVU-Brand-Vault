@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T07:08:05.653725+00:00",
+  "updated_at_utc": "2026-12-12T07:14:34.318374+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -28,7 +28,9 @@
     "products_entries_hash_mismatch": 0,
     "duplicate_hash_groups": 0,
     "inventory_conflicts": 12,
-    "industrial_without_sku": 7
+    "industrial_without_sku": 7,
+    "products_image_files": 378,
+    "products_unregistered_files": 0
   },
   "queue_states": {
     "owner_approved": 125,
@@ -2049,7 +2051,8 @@
         "state": "blocked_visual_qa",
         "reason": "One correction failed: unsupported long central seam rather than verified short end; no safe logo placement."
       }
-    ]
+    ],
+    "unregistered_products_paths": []
   },
   "next_priority_jobs": [
     {
