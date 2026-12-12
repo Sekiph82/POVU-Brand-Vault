@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T20:34:16.140180+00:00",
+  "updated_at_utc": "2026-12-12T20:41:54.348982+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -8,7 +8,7 @@
     "required_image_jobs": 1666,
     "queue_qa_approved_jobs": 58,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 115,
+    "pending_visual_qa_jobs": 116,
     "remaining_queue_jobs": 1483,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
@@ -35,8 +35,8 @@
   "queue_states": {
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
-    "pending_visual_qa": 115,
-    "pending": 1258,
+    "pending_visual_qa": 116,
+    "pending": 1257,
     "qa_approved": 58,
     "rejected": 2,
     "blocked": 4,
@@ -68,8 +68,8 @@
       "queue_total": 14,
       "queue_by_state": {
         "owner_approved": 2,
-        "pending_visual_qa": 1,
-        "pending": 11
+        "pending_visual_qa": 2,
+        "pending": 10
       },
       "verified_products_files": 4,
       "conflict": true
@@ -2186,7 +2186,7 @@
     {
       "sku": "POVU-HWP-1KG",
       "view": "advertisement",
-      "state": "pending"
+      "state": "pending_visual_qa"
     },
     {
       "sku": "POVU-HWP-1KG",
