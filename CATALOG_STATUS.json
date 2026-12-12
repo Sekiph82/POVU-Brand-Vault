@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at_utc": "2026-12-12T09:10:21.874790+00:00",
+  "updated_at_utc": "2026-12-12T09:49:09.070643+00:00",
   "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
   "counts": {
     "sku_records": 119,
@@ -8,7 +8,7 @@
     "required_image_jobs": 1666,
     "queue_qa_approved_jobs": 48,
     "queue_owner_approved_jobs": 125,
-    "pending_visual_qa_jobs": 141,
+    "pending_visual_qa_jobs": 140,
     "remaining_queue_jobs": 1493,
     "produced_unique_images": "UNKNOWN",
     "user_approved_unique_images": "UNKNOWN",
@@ -36,11 +36,11 @@
     "owner_approved": 125,
     "awaiting_identity_evidence": 53,
     "pending": 1259,
-    "pending_visual_qa": 141,
+    "pending_visual_qa": 140,
     "qa_approved": 48,
     "rejected": 2,
     "blocked": 3,
-    "blocked_visual_qa": 35
+    "blocked_visual_qa": 36
   },
   "rates": {
     "queue_accepted_percent": 10.38,
@@ -652,8 +652,8 @@
       "queue_by_state": {
         "owner_approved": 1,
         "qa_approved": 5,
-        "blocked_visual_qa": 6,
-        "pending_visual_qa": 2
+        "blocked_visual_qa": 7,
+        "pending_visual_qa": 1
       },
       "verified_products_files": 8,
       "conflict": false
@@ -1917,6 +1917,12 @@
         "view": "right45",
         "state": "blocked_visual_qa",
         "reason": "Text safety correction still leaves SURFACES touching adjacent icon; targeted correction exhausted."
+      },
+      {
+        "sku": "POVU-AFM-30ML",
+        "view": "family",
+        "state": "blocked_visual_qa",
+        "reason": "Family benefit captions too small after targeted type correction; candidate retained."
       },
       {
         "sku": "POVU-AFM-30ML",
