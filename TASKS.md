@@ -30,3 +30,11 @@ All tasks are OPEN until backed by actual local-file evidence. This repository i
 
 ## Constraints
 No changes to nine approved character identities. No output from ImageGen may overwrite originals. Never infer design approval from file names alone. Preserve existing tasks and existing approved assets. The campus project is finished; do not reopen it.
+
+## BV-04 — Catalogue reporting and product production (owner directive)
+- [x] BV-040: Create source-backed local catalogue status JSON/Markdown and daily history; unknown metrics remain UNKNOWN.
+- [ ] BV-041: Verify the reports are accessible on GitHub main, and maintain automatic refresh on production, review, and synchronization events.
+- [ ] BV-042: Reconcile unique owner-approved assets, duplicate files, missing files, and actual Products placement against source evidence.
+- [ ] BV-043: Reconcile 12 catalogue conflicts, seven industrial entries without SKU, and remaining SKU/packaging discrepancies without inventing identifiers.
+- [ ] BV-044: Compare POVU ERP, POVU CONNECT, and Vault product/packaging/image identities; report unverified application transfers separately.
+- [ ] BV-045: Continue the existing SKU-by-SKU 14-view ImageGen queue; retain owner approvals and record QA, pending owner review, failures and blocked tasks separately.

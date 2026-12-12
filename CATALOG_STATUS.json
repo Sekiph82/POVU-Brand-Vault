@@ -1,0 +1,2119 @@
+{
+  "schema_version": 1,
+  "updated_at_utc": "2026-12-12T07:08:05.653725+00:00",
+  "scope": "Local queue records and hash-verified Products manifest; counts are not equivalent to unique images or commercial approval.",
+  "counts": {
+    "sku_records": 119,
+    "packaging_candidates": 119,
+    "required_image_jobs": 1666,
+    "queue_qa_approved_jobs": 40,
+    "queue_owner_approved_jobs": 125,
+    "pending_visual_qa_jobs": 148,
+    "remaining_queue_jobs": 1501,
+    "produced_unique_images": "UNKNOWN",
+    "user_approved_unique_images": "UNKNOWN",
+    "rejected_unique_images": "UNKNOWN",
+    "generated_last_24h": "UNKNOWN",
+    "owner_approved_last_24h": "UNKNOWN",
+    "erp_completed_product_cards": "UNKNOWN",
+    "erp_completed_packaging_cards": "UNKNOWN",
+    "connect_completed_product_cards": "UNKNOWN",
+    "connect_completed_packaging_cards": "UNKNOWN",
+    "vault_completed_product_cards": "UNKNOWN",
+    "vault_completed_packaging_cards": "UNKNOWN",
+    "images_transferred_to_applications": "UNKNOWN",
+    "products_manifest_entries": 378,
+    "products_entries_hash_verified": 378,
+    "products_entries_missing": 0,
+    "products_entries_hash_mismatch": 0,
+    "duplicate_hash_groups": 0,
+    "inventory_conflicts": 12,
+    "industrial_without_sku": 7
+  },
+  "queue_states": {
+    "owner_approved": 125,
+    "awaiting_identity_evidence": 53,
+    "pending": 1263,
+    "pending_visual_qa": 148,
+    "qa_approved": 40,
+    "rejected": 2,
+    "blocked": 3,
+    "blocked_visual_qa": 32
+  },
+  "rates": {
+    "queue_accepted_percent": 9.9,
+    "numerator_accepted_jobs": 165,
+    "denominator_required_jobs": 1666,
+    "owner_approval_rate": "UNKNOWN"
+  },
+  "sku_packaging_status": [
+    {
+      "sku": "POVU-HWP-20G",
+      "packaging": "sachet",
+      "quantity": "20g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "awaiting_identity_evidence": 13
+      },
+      "verified_products_files": 3,
+      "conflict": true
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "packaging": "pouch",
+      "quantity": "1kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": true
+    },
+    {
+      "sku": "POVU-HWP-10KG",
+      "packaging": "bag",
+      "quantity": "10kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": true
+    },
+    {
+      "sku": "POVU-WCP-40G",
+      "packaging": "sachet",
+      "quantity": "40g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-WCP-1KG",
+      "packaging": "pouch",
+      "quantity": "1kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-WCP-10KG",
+      "packaging": "bag",
+      "quantity": "10kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 13,
+        "owner_approved": 1
+      },
+      "verified_products_files": 2,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-CGP-40G",
+      "packaging": "sachet",
+      "quantity": "40g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 7,
+        "qa_approved": 4,
+        "rejected": 2
+      },
+      "verified_products_files": 7,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-CGP-1KG",
+      "packaging": "pouch",
+      "quantity": "1kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 9,
+        "qa_approved": 4
+      },
+      "verified_products_files": 7,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-CGP-10KG",
+      "packaging": "bag",
+      "quantity": "10kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending_visual_qa": 8,
+        "qa_approved": 3,
+        "blocked": 1
+      },
+      "verified_products_files": 7,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-OXB-20G",
+      "packaging": "sachet",
+      "quantity": "20g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-OXB-1KG",
+      "packaging": "pouch",
+      "quantity": "1kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-OXB-10KG",
+      "packaging": "bag",
+      "quantity": "10kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SCS-25G",
+      "packaging": "sachet",
+      "quantity": "25g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "awaiting_identity_evidence": 13
+      },
+      "verified_products_files": 3,
+      "conflict": true
+    },
+    {
+      "sku": "POVU-SCS-1KG",
+      "packaging": "pouch",
+      "quantity": "1kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SCS-10KG",
+      "packaging": "bag",
+      "quantity": "10kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-CFL-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 9,
+        "blocked_visual_qa": 3,
+        "qa_approved": 1
+      },
+      "verified_products_files": 5,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-CFL-40ML",
+      "packaging": "sachet",
+      "quantity": "40ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 9,
+        "qa_approved": 2,
+        "blocked_visual_qa": 2
+      },
+      "verified_products_files": 5,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-WFL-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-WFL-50ML",
+      "packaging": "sachet",
+      "quantity": "50ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SBL-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SBL-40ML",
+      "packaging": "sachet",
+      "quantity": "40ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-FLS-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-PRS-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-FSF-30ML",
+      "packaging": "sachet",
+      "quantity": "30ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "awaiting_identity_evidence": 13
+      },
+      "verified_products_files": 3,
+      "conflict": true
+    },
+    {
+      "sku": "POVU-SFB-20L",
+      "packaging": "drum",
+      "quantity": "20L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-PWB-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-STL-50ML",
+      "packaging": "sachet",
+      "quantity": "50ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-STL-500ML",
+      "packaging": "bottle",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-LMB-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-LMB-15ML",
+      "packaging": "sachet",
+      "quantity": "15ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-ORS-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-GFD-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-ALC-30ML",
+      "packaging": "sachet",
+      "quantity": "30ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending_visual_qa": 9,
+        "qa_approved": 1,
+        "blocked_visual_qa": 2
+      },
+      "verified_products_files": 6,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-ALC-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending_visual_qa": 9,
+        "qa_approved": 1,
+        "blocked_visual_qa": 2
+      },
+      "verified_products_files": 6,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-BGS-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending_visual_qa": 9,
+        "qa_approved": 1,
+        "blocked_visual_qa": 2
+      },
+      "verified_products_files": 5,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-GRA-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SCG-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-CRV-20ML",
+      "packaging": "sachet",
+      "quantity": "20ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "qa_approved": 5,
+        "blocked_visual_qa": 5,
+        "blocked": 2,
+        "pending_visual_qa": 2
+      },
+      "verified_products_files": 9,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-CRV-500ML",
+      "packaging": "trigger",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "qa_approved": 6,
+        "pending": 4,
+        "pending_visual_qa": 3,
+        "blocked_visual_qa": 1
+      },
+      "verified_products_files": 11,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-FLF-1L",
+      "packaging": "bottle",
+      "quantity": "1L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 6,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-FLF-30ML",
+      "packaging": "sachet",
+      "quantity": "30ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-BWG-750ML",
+      "packaging": "angled",
+      "quantity": "750ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "blocked_visual_qa": 1,
+        "pending": 12,
+        "owner_approved": 1
+      },
+      "verified_products_files": 2,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-BWG-50ML",
+      "packaging": "sachet",
+      "quantity": "50ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 8,
+        "qa_approved": 2,
+        "blocked_visual_qa": 2,
+        "pending": 1
+      },
+      "verified_products_files": 6,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-CRS-500G",
+      "packaging": "bottle",
+      "quantity": "500g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending_visual_qa": 8,
+        "qa_approved": 4
+      },
+      "verified_products_files": 8,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SHS-500ML",
+      "packaging": "trigger",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-BSP-50ML",
+      "packaging": "sachet",
+      "quantity": "50ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 0,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-BSP-500ML",
+      "packaging": "angled",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 0,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-AQF-300ML",
+      "packaging": "trigger",
+      "quantity": "300ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 0,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-AFM-30ML",
+      "packaging": "sachet",
+      "quantity": "30ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 9,
+        "qa_approved": 1,
+        "blocked_visual_qa": 3
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-AFM-500ML",
+      "packaging": "bottle",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 10,
+        "qa_approved": 1,
+        "blocked_visual_qa": 2
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-CBC-500ML",
+      "packaging": "trigger",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 3,
+        "pending_visual_qa": 10,
+        "qa_approved": 1
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-PLC-500ML",
+      "packaging": "pump",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 13,
+        "owner_approved": 1
+      },
+      "verified_products_files": 2,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-PLC-5ML",
+      "packaging": "sachet",
+      "quantity": "5ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-WTT-75G",
+      "packaging": "tube",
+      "quantity": "75g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-WTT-6G",
+      "packaging": "sachet",
+      "quantity": "6g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SHH-250ML",
+      "packaging": "bottle",
+      "quantity": "250ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SHH-8ML",
+      "packaging": "sachet",
+      "quantity": "8ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SBS-250ML",
+      "packaging": "bottle",
+      "quantity": "250ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 0,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SBS-8ML",
+      "packaging": "sachet",
+      "quantity": "8ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 0,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-FSP-250ML",
+      "packaging": "bottle",
+      "quantity": "250ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-FSP-8ML",
+      "packaging": "sachet",
+      "quantity": "8ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-FSP-20L",
+      "packaging": "drum",
+      "quantity": "20L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SFH-500ML",
+      "packaging": "pump",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SLC-250ML",
+      "packaging": "bottle",
+      "quantity": "250ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SLC-10ML",
+      "packaging": "sachet",
+      "quantity": "10ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SLC-20L",
+      "packaging": "drum",
+      "quantity": "20L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-GLC-10ML",
+      "packaging": "sachet",
+      "quantity": "10ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-GLC-150ML",
+      "packaging": "pump",
+      "quantity": "150ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 13,
+        "owner_approved": 1
+      },
+      "verified_products_files": 2,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SGL-10ML",
+      "packaging": "sachet",
+      "quantity": "10ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SGL-150ML",
+      "packaging": "pump",
+      "quantity": "150ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SMS-100ML",
+      "packaging": "bottle",
+      "quantity": "100ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "awaiting_identity_evidence": 14
+      },
+      "verified_products_files": 0,
+      "conflict": true
+    },
+    {
+      "sku": "POVU-BDS-20ML",
+      "packaging": "sachet",
+      "quantity": "20ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 9,
+        "qa_approved": 1,
+        "blocked_visual_qa": 2,
+        "pending": 1
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-BDS-250ML",
+      "packaging": "pump",
+      "quantity": "250ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "blocked_visual_qa": 1,
+        "pending": 12,
+        "owner_approved": 1
+      },
+      "verified_products_files": 2,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-PBP-20L",
+      "packaging": "drum",
+      "quantity": "20L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SCP-20L",
+      "packaging": "drum",
+      "quantity": "20L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-DSP-20L",
+      "packaging": "drum",
+      "quantity": "20L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SSP-20L",
+      "packaging": "drum",
+      "quantity": "20L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-QAC-500ML",
+      "packaging": "trigger",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-QAC-20L",
+      "packaging": "drum",
+      "quantity": "20L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-GTR-250ML",
+      "packaging": "bottle",
+      "quantity": "250ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-GTR-10L",
+      "packaging": "drum",
+      "quantity": "10L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-LDS-500ML",
+      "packaging": "bottle",
+      "quantity": "500ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-LDS-10L",
+      "packaging": "drum",
+      "quantity": "10L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SFW-64",
+      "packaging": "wipes",
+      "quantity": "64pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-SFW-100",
+      "packaging": "wipes",
+      "quantity": "100pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-MDW-50",
+      "packaging": "wipes",
+      "quantity": "50pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-MDW-100",
+      "packaging": "wipes",
+      "quantity": "100pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-FFT-50",
+      "packaging": "wipes",
+      "quantity": "50pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-FFT-80",
+      "packaging": "wipes",
+      "quantity": "80pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-BBW-48",
+      "packaging": "wipes",
+      "quantity": "48pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 10,
+        "qa_approved": 1,
+        "blocked_visual_qa": 2
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "POVU-BBW-72",
+      "packaging": "wipes",
+      "quantity": "72pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending_visual_qa": 10,
+        "qa_approved": 1,
+        "blocked_visual_qa": 2
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "STG-SCALESHIELD-20G-SACHET",
+      "packaging": "sachet",
+      "quantity": "20g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": true
+    },
+    {
+      "sku": "STG-HAND-WASH-POWDER-10G-SACHET",
+      "packaging": "sachet",
+      "quantity": "10g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": true
+    },
+    {
+      "sku": "STG-SOFTTOUCH-30ML-SACHET",
+      "packaging": "sachet",
+      "quantity": "30ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": true
+    },
+    {
+      "sku": "STG-SMOOTHSHAVE-100ML-TUBE",
+      "packaging": "tube",
+      "quantity": "100ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": true
+    },
+    {
+      "sku": "STG-LEMONBRIGHT-750ML-BOTTLE",
+      "packaging": "bottle",
+      "quantity": "750ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-ALLCLEAN-750ML-TRIGGER",
+      "packaging": "trigger",
+      "quantity": "750ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-SHINYHAIR-400ML-BOTTLE",
+      "packaging": "bottle",
+      "quantity": "400ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-FRESHSPLASH-400ML-BOTTLE",
+      "packaging": "bottle",
+      "quantity": "400ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-SMOOTHSHAVE-200ML-TUBE",
+      "packaging": "tube",
+      "quantity": "200ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-BODYSOFT-400ML-PUMP",
+      "packaging": "pump",
+      "quantity": "400ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-QACSHIELD-5L-DRUM",
+      "packaging": "drum",
+      "quantity": "5L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "STG-LAUNDRYSHIELD-PROFESSIONAL-DETERGENT-10KG-BAG",
+      "packaging": "bag",
+      "quantity": "10kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "STG-SURFACEPRO-5L-DRUM",
+      "packaging": "drum",
+      "quantity": "5L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": false
+    },
+    {
+      "sku": "STG-SAFEWIPE-80PCS-WIPES",
+      "packaging": "wipes",
+      "quantity": "80pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-MEDIWIPE-CHX-72PCS-WIPES",
+      "packaging": "wipes",
+      "quantity": "72pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-FRESHFLUSH-60PCS-WIPES",
+      "packaging": "wipes",
+      "quantity": "60pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-WHITECARE-5KG-BAG",
+      "packaging": "bag",
+      "quantity": "5kg",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-LAUNDRYSHIELD-LIQUID-DETERGENT-20L-DRUM",
+      "packaging": "drum",
+      "quantity": "20L",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 13,
+        "owner_approved": 1
+      },
+      "verified_products_files": 2,
+      "conflict": false
+    },
+    {
+      "sku": "STG-CRYSTALVIEW-750ML-TRIGGER",
+      "packaging": "trigger",
+      "quantity": "750ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-FLOORFRESH-ALL-PURPOSE-CLEANER-750ML-BOTTLE",
+      "packaging": "bottle",
+      "quantity": "750ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "STG-DISHWASH-750ML-PUMP",
+      "packaging": "pump",
+      "quantity": "750ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 1,
+      "conflict": true
+    },
+    {
+      "sku": "STG-GLOWCLEAN-SHAMPOO-BOTTLE",
+      "packaging": "bottle",
+      "quantity": "?",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 0,
+      "conflict": true
+    },
+    {
+      "sku": "STG-CABINCLEAN-200ML-TRIGGER",
+      "packaging": "trigger",
+      "quantity": "200ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-OXYBRIGHT-DETERGENT-20G-SACHET",
+      "packaging": "sachet",
+      "quantity": "20g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "pending": 14
+      },
+      "verified_products_files": 0,
+      "conflict": false
+    },
+    {
+      "sku": "STG-FLORASOFT-20G-SACHET",
+      "packaging": "sachet",
+      "quantity": "20g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-GLOWCLEAN-SHAMPOO-20G-SACHET",
+      "packaging": "sachet",
+      "quantity": "20g",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    },
+    {
+      "sku": "STG-AUTOFOAM-50ML-SACHET",
+      "packaging": "sachet",
+      "quantity": "50ml",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 1,
+        "pending": 13
+      },
+      "verified_products_files": 3,
+      "conflict": false
+    },
+    {
+      "sku": "STG-MEDIWIPEEX-100PCS-WIPES",
+      "packaging": "wipes",
+      "quantity": "100pcs",
+      "queue_total": 14,
+      "queue_by_state": {
+        "owner_approved": 2,
+        "pending": 12
+      },
+      "verified_products_files": 4,
+      "conflict": false
+    }
+  ],
+  "issues": {
+    "missing_products_paths": [],
+    "hash_mismatch_paths": [],
+    "duplicate_groups": [],
+    "conflicting_skus": [
+      "POVU-HWP-20G",
+      "POVU-HWP-1KG",
+      "POVU-HWP-10KG",
+      "POVU-SCS-25G",
+      "POVU-FSF-30ML",
+      "POVU-SMS-100ML",
+      "STG-SCALESHIELD-20G-SACHET",
+      "STG-HAND-WASH-POWDER-10G-SACHET",
+      "STG-SOFTTOUCH-30ML-SACHET",
+      "STG-SMOOTHSHAVE-100ML-TUBE",
+      "STG-DISHWASH-750ML-PUMP",
+      "STG-GLOWCLEAN-SHAMPOO-BOTTLE"
+    ],
+    "industrial_without_sku_ids": [
+      "STG-IND-DUST-SUPPRESSION-LIQUID-WATER-BASED",
+      "STG-IND-WATER-BASED-DEFOAMER",
+      "STG-IND-PROCESS-WATER-ANTISCALANT-AQUEOUS",
+      "STG-IND-COOLING-TOWER-BIOCIDE-WATER-BASED",
+      "STG-IND-BOILER-TREATMENT-BLEND-NON-SOLVENT",
+      "STG-IND-PH-ADJUSTER-SOLUTIONS",
+      "STG-IND-NEUTRALIZER-SOLUTIONS"
+    ],
+    "blocked_jobs": [
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "catalogue",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "mascot",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "advertisement",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "back",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "right",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "left",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "right45",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "left45",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "family",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "carton",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "retail",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "pos",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-HWP-20G",
+        "view": "label-front",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-CGP-10KG",
+        "view": "carton",
+        "state": "blocked",
+        "reason": "First concept missing catalogue reference in tool inputs; targeted correction rejected for extra leaves."
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "catalogue",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "mascot",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "advertisement",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "back",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "right",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "left",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "right45",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "left45",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "family",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "carton",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "retail",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "pos",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SCS-25G",
+        "view": "label-front",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-CFL-1L",
+        "view": "back",
+        "state": "blocked_visual_qa",
+        "reason": "Both attempts retained background glow and filled handle opening; targeted correction failed."
+      },
+      {
+        "sku": "POVU-CFL-1L",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "Side profile has no printable panel for required logo; correction does not establish source-backed side label."
+      },
+      {
+        "sku": "POVU-CFL-1L",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "Corrected profile still retains nontransparent background glow and has no printable panel for required logo."
+      },
+      {
+        "sku": "POVU-CFL-40ML",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "True sachet edge has insufficient printable width for required readable logo within bounds."
+      },
+      {
+        "sku": "POVU-CFL-40ML",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "True sachet edge has insufficient printable width for required readable logo within bounds."
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "catalogue",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "mascot",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "advertisement",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "back",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "right",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "left",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "right45",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "left45",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "family",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "carton",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "retail",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "pos",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-FSF-30ML",
+        "view": "label-front",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-ALC-30ML",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "Targeted correction invented wide side panel; actual narrow edge cannot carry readable official logo. No actual side reference."
+      },
+      {
+        "sku": "POVU-ALC-30ML",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "Targeted correction invented wide side panel; actual narrow edge cannot carry readable official logo. No actual side reference."
+      },
+      {
+        "sku": "POVU-ALC-1L",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "Side correction has no product name and visible label too narrow for complete official logo."
+      },
+      {
+        "sku": "POVU-ALC-1L",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "Side correction has no product name and visible label too narrow for complete official logo."
+      },
+      {
+        "sku": "POVU-BGS-1L",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "Two attempts retain visible background glow instead of transparent side view; correction failed."
+      },
+      {
+        "sku": "POVU-BGS-1L",
+        "view": "family",
+        "state": "blocked_visual_qa",
+        "reason": "Two copies of same 1 L SKU; no distinct product-family variants established."
+      },
+      {
+        "sku": "POVU-CRV-20ML",
+        "view": "mascot",
+        "state": "blocked_visual_qa",
+        "reason": "Original cutout blurred when scaled; targeted replacement has transparent holes through Bubbles face."
+      },
+      {
+        "sku": "POVU-CRV-20ML",
+        "view": "right",
+        "state": "blocked",
+        "reason": "First side candidate implausibly tapered; correction blocked by ImageGen output moderation (request 4331dcca-17f4-4bac-aba3-acaf07d963bc)."
+      },
+      {
+        "sku": "POVU-CRV-20ML",
+        "view": "left",
+        "state": "blocked",
+        "reason": "ImageGen output moderation blocked; request id 5c29200a-9148-4977-852f-7d7aa419bb4b."
+      },
+      {
+        "sku": "POVU-CRV-20ML",
+        "view": "family",
+        "state": "blocked_visual_qa",
+        "reason": "Targeted correction fixed sprayer alpha, but resampled glyph masks overlap on both product labels."
+      },
+      {
+        "sku": "POVU-CRV-20ML",
+        "view": "carton",
+        "state": "blocked_visual_qa",
+        "reason": "Both ImageGen attempts failed transparency: persistent opaque blue glow."
+      },
+      {
+        "sku": "POVU-CRV-20ML",
+        "view": "retail",
+        "state": "blocked_visual_qa",
+        "reason": "Targeted correction fixed logo aspect, but caption and quantity glyph masks still overlap after downscaling."
+      },
+      {
+        "sku": "POVU-CRV-20ML",
+        "view": "pos",
+        "state": "blocked_visual_qa",
+        "reason": "Targeted correction still overlaps header logo and shelf rails."
+      },
+      {
+        "sku": "POVU-CRV-500ML",
+        "view": "pos",
+        "state": "blocked_visual_qa",
+        "reason": "Targeted size correction overlaps shelf and header; fine labels remain small."
+      },
+      {
+        "sku": "POVU-BWG-750ML",
+        "view": "front",
+        "state": "blocked_visual_qa",
+        "reason": "After targeted correction, catalogue comparison still shows wider bottle and different logo/text proportions; exact master not established."
+      },
+      {
+        "sku": "POVU-BWG-50ML",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "True edge view is too narrow to fit required readable official logo without leaving the package."
+      },
+      {
+        "sku": "POVU-BWG-50ML",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "Direct side is too narrow for readable official logo inside package boundary."
+      },
+      {
+        "sku": "POVU-AFM-30ML",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "Single side profile corrected, but front label is too narrow to place the complete official logo visibly inside its boundaries; one targeted correction exhausted."
+      },
+      {
+        "sku": "POVU-AFM-30ML",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "Single side profile corrected, but front label is too narrow to place the complete official logo visibly inside its boundaries; one targeted correction exhausted."
+      },
+      {
+        "sku": "POVU-AFM-30ML",
+        "view": "label-front",
+        "state": "blocked_visual_qa",
+        "reason": "Targeted flat-label correction retains package-like corner folds and needs editable glyph evidence; both candidates preserved."
+      },
+      {
+        "sku": "POVU-AFM-500ML",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "Product name, type and quantity missing on visible label; no safe logo placement verified."
+      },
+      {
+        "sku": "POVU-AFM-500ML",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "Visible label is too narrow for the complete official logo and readable benefit text without overflow or distortion."
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "front",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "catalogue",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "mascot",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "advertisement",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "back",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "right",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "left",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "right45",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "left45",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "family",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "carton",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "retail",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "pos",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-SMS-100ML",
+        "view": "label-front",
+        "state": "awaiting_identity_evidence",
+        "reason": "Catalogue page needs SKU-specific identification"
+      },
+      {
+        "sku": "POVU-BDS-20ML",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "One correction failed: narrow sealed edge has no space for legible official logo; actual side artwork unavailable."
+      },
+      {
+        "sku": "POVU-BDS-20ML",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "One correction failed: narrow sealed edge has no space for legible official logo; actual side artwork unavailable."
+      },
+      {
+        "sku": "POVU-BDS-250ML",
+        "view": "front",
+        "state": "blocked_visual_qa",
+        "reason": "Catalogue typography, label graphic and spacing fidelity failed after targeted and systematic corrections."
+      },
+      {
+        "sku": "POVU-BBW-48",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "Correction invented a pump-like closure and vertical package silhouette. One targeted correction failed."
+      },
+      {
+        "sku": "POVU-BBW-48",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "Correction invented an across-panel seal; no verified side artwork or safe logo panel. One targeted correction failed."
+      },
+      {
+        "sku": "POVU-BBW-72",
+        "view": "right",
+        "state": "blocked_visual_qa",
+        "reason": "One correction failed: unsupported long central seam rather than verified short end; no safe logo placement."
+      },
+      {
+        "sku": "POVU-BBW-72",
+        "view": "left",
+        "state": "blocked_visual_qa",
+        "reason": "One correction failed: unsupported long central seam rather than verified short end; no safe logo placement."
+      }
+    ]
+  },
+  "next_priority_jobs": [
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "catalogue",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "mascot",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "advertisement",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "back",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "right",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "left",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "right45",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "left45",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "family",
+      "state": "pending"
+    },
+    {
+      "sku": "POVU-HWP-1KG",
+      "view": "carton",
+      "state": "pending"
+    }
+  ],
+  "sources": [
+    ".codex-product-master/inventory/SKU_MASTER.json",
+    ".codex-product-master/inventory/PACKAGING_CANDIDATES.json",
+    ".codex-product-master/inventory/ADDITIONAL_INDUSTRIAL_PRODUCTS.json",
+    ".codex-product-master/imagegen/queue.csv",
+    "Products/PRODUCTS_MANIFEST.json",
+    "Products file SHA-256"
+  ],
+  "limitations": [
+    "Owner-approved queue jobs are recorded states, not a count of unique user-approved files.",
+    "Product file counts represent manifest entries; duplicate hashes are reported separately.",
+    "External application card and transfer counts require independent integration evidence."
+  ]
+}
