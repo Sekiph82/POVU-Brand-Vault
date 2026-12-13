@@ -1,6 +1,6 @@
 # Catalogue status
 
-Updated: 2026-12-13T04:02:56.677951+00:00
+Updated: 2026-12-13T04:20:27.671927+00:00
 
 Counts are based on local records and SHA-256 verification. UNKNOWN means evidence was not available.
 
@@ -9,10 +9,10 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - sku_records: 119
 - packaging_candidates: 119
 - required_image_jobs: 1666
-- queue_qa_approved_jobs: 61
+- queue_qa_approved_jobs: 62
 - queue_owner_approved_jobs: 125
-- pending_visual_qa_jobs: 117
-- remaining_queue_jobs: 1480
+- pending_visual_qa_jobs: 116
+- remaining_queue_jobs: 1479
 - produced_unique_images: UNKNOWN
 - user_approved_unique_images: UNKNOWN
 - rejected_unique_images: UNKNOWN
@@ -25,14 +25,14 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - vault_completed_product_cards: UNKNOWN
 - vault_completed_packaging_cards: UNKNOWN
 - images_transferred_to_applications: UNKNOWN
-- products_manifest_entries: 402
-- products_entries_hash_verified: 402
+- products_manifest_entries: 403
+- products_entries_hash_verified: 403
 - products_entries_missing: 0
 - products_entries_hash_mismatch: 0
 - duplicate_hash_groups: 0
 - inventory_conflicts: 12
 - industrial_without_sku: 7
-- products_image_files: 402
+- products_image_files: 403
 - products_unregistered_files: 0
 
 ## Queue states
@@ -42,13 +42,13 @@ Counts are based on local records and SHA-256 verification. UNKNOWN means eviden
 - blocked_visual_qa: 57
 - owner_approved: 125
 - pending: 1246
-- pending_visual_qa: 117
-- qa_approved: 61
+- pending_visual_qa: 116
+- qa_approved: 62
 - rejected: 2
 
 ## Rates
 
-- Queue accepted jobs: 186/1666 (11.16%); owner approval rate: UNKNOWN.
+- Queue accepted jobs: 187/1666 (11.22%); owner approval rate: UNKNOWN.
 
 ## Sources and limits
 
@@ -70,7 +70,7 @@ Per-SKU details, blocked jobs, duplicate paths, and discrepancies are in CATALOG
 | SKU | Packaging | Quantity | Jobs | Accepted jobs | Products files |
 | --- | --- | --- | ---: | ---: | ---: |
 | POVU-HWP-20G | sachet | 20g | 14 | 1 | 3 |
-| POVU-HWP-1KG | pouch | 1kg | 14 | 5 | 7 |
+| POVU-HWP-1KG | pouch | 1kg | 14 | 6 | 8 |
 | POVU-HWP-10KG | bag | 10kg | 14 | 2 | 4 |
 | POVU-WCP-40G | sachet | 40g | 14 | 1 | 3 |
 | POVU-WCP-1KG | pouch | 1kg | 14 | 1 | 3 |
